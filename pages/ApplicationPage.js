@@ -50,4 +50,29 @@ export class ApplicationPage {
 
         await expect(this.loginButton).toBeVisible();
     }
+async enterUsername(username) {
+        await this.usernameField.fill(username);
+    }
+
+    // Enter password
+    async enterPassword(password) {
+        await this.passwordField.fill(password);
+    }
+
+    // Click login button
+    async clickLogin() {
+        await this.loginButton.click();
+    }
+
+    // Perform login
+    async login(username, password) {
+        await this.enterUsername(username);
+        await this.enterPassword(password);
+        await this.clickLogin();
+    }
 }
+
+
+
+
+

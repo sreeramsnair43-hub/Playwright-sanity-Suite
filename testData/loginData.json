@@ -1,8 +1,8 @@
 {
   "login": {
     "validUser": {
-      "email": "test101@yopmail.com",
-      "password": "Testavatar1@"
+      "username": "standard_user",
+      "password": "secret_sauce"
     },
     "invalidUser": {
       "email": "invalid@test.com",
