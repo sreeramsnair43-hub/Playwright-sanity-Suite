@@ -6,7 +6,7 @@
   "scripts": {
     "sanity":"npx playwright test",
     "p1tests" : "npx playwright test --grep @p1",
-    "p2 tests": "npx playwright test --grep @p2"
+    "p2tests": "npx playwright test --grep @p2"
   },
   "keywords": [],
   "author": "",
