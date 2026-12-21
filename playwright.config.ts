@@ -7,7 +7,7 @@ export default defineConfig({
 
     timeout: 60000,
 
-    fullyParallel: false,
+    fullyParallel: true,
 
     retries: 1,
 
