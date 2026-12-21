@@ -3,7 +3,11 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "sanity":"npx playwright test",
+    "p1tests" : "npx playwright test --grep @p1",
+    "p2 tests": "npx playwright test --grep @p2"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
