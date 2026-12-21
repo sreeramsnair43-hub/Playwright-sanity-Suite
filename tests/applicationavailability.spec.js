@@ -2,7 +2,7 @@
 import { test } from '@playwright/test';
 import { ApplicationPage } from '../pages/ApplicationPage';
 
-test('SAN-001 - Verify application availability after deployment', async ({ page }) => {
+test('SAN-001 - Verify application availability after deployment',{ tag: '@p2' },async ({ page }) => {
 
     const applicationPage = new ApplicationPage(page);
 

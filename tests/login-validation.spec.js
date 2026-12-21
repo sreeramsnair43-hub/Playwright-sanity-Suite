@@ -5,7 +5,7 @@ import { ApplicationPage } from '../pages/ApplicationPage';
 import { ProductPage } from '../pages/ProductPage'
 const loginData = require('../testData/loginData.json')
 
-test.only('SAN-002 - Verify successful login and PLP navigation', async ({ page }) => {
+test.only(' SAN-002 - Verify successful login and PLP navigation',{ tag: '@p1' }, async ({ page }) => {
 
     const applicationPage = new ApplicationPage(page);
 
