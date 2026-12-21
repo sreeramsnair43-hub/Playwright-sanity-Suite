@@ -11,7 +11,7 @@ export default defineConfig({
 
     retries: 1,
 
-    workers: 3,
+    workers: 2,
 
     reporter: 'html',
 
